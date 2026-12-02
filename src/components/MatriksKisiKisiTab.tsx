@@ -241,7 +241,7 @@ export const MatriksKisiKisiTab: React.FC<MatriksKisiKisiTabProps> = ({ question
             </div>
           </div>
           <span className="text-[11px] text-slate-400 mt-3 pt-2 border-t border-slate-100 block">
-            Distribusi kesukaran seimbang (Mudah, Sedang, Sukar)
+            Proporsi kesukaran berfokus pada tingkat Rendah (Mudah) &amp; Sedang
           </span>
         </div>
 

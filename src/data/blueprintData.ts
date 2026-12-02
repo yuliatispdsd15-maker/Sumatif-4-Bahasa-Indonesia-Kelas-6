@@ -14,231 +14,231 @@ export interface BlueprintDefinition {
   bobotSkor: number;
 }
 
-// Peta acuan default 25 butir soal Kurikulum Merdeka (Bahasa Indonesia Kelas 6)
+// Peta acuan default 25 butir soal Kurikulum Merdeka (Bahasa Indonesia Kelas 6 - Rendah & Sedang)
 export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
   1: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat memahami makna kosakata baru dan menentukan sinonim kata dalam teks bertema pelestarian bumi.',
+      'Peserta didik dapat memahami makna kosakata baru dan menentukan sinonim kata dalam kalimat sederhana.',
     indikatorSoal:
-      'Disajikan kutipan paragraf tentang pelestarian hutan bakau, peserta didik dapat menentukan sinonim kata "habitat" dengan tepat.',
+      'Disajikan kalimat singkat bertema pelestarian pantai, peserta didik dapat menentukan sinonim kata "habitat" dengan tepat.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   2: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menentukan antonim (lawan kata) suatu kata sifat atau keadaan dalam konteks kalimat keberagaman.',
+      'Peserta didik dapat menentukan antonim (lawan kata) suatu kata sifat dalam kalimat sederhana.',
     indikatorSoal:
-      'Disajikan kalimat tentang kerukunan masyarakat di era globalisasi, peserta didik dapat menentukan antonim kata "harmonis" dengan tepat.',
+      'Disajikan kalimat singkat tentang kerukunan warga, peserta didik dapat menentukan antonim kata "rukun" dengan tepat.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   3: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat mengidentifikasi ide pokok dari paragraf informasi bertema inovasi ramah lingkungan.',
+      'Peserta didik dapat mengidentifikasi ide pokok dari paragraf singkat.',
     indikatorSoal:
-      'Disajikan satu paragraf informasi mengenai transportasi ramah lingkungan, peserta didik dapat menentukan ide pokok paragraf tersebut.',
-    levelKognitif: 'L2',
+      'Disajikan paragraf singkat dua kalimat tentang manfaat bersepeda, peserta didik dapat menentukan ide pokok paragraf.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   4: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat membedakan kalimat utama dan ide pendukung dalam teks bertema keberagaman budaya.',
+      'Peserta didik dapat membedakan kalimat utama dan ide pendukung dalam teks singkat.',
     indikatorSoal:
-      'Disajikan empat kalimat bernomor tentang keberagaman budaya Nusantara, peserta didik dapat menunjukkan kalimat yang berfungsi sebagai ide pendukung contoh konkret.',
+      'Disajikan tiga kalimat bernomor tentang tarian daerah, peserta didik dapat menunjukkan kalimat ide pendukung.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   5: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menyimpulkan isi teks pendek bertema persatuan dalam keberagaman.',
+      'Peserta didik dapat menyimpulkan isi teks pendek bertema kerja sama dalam keberagaman.',
     indikatorSoal:
-      'Disajikan paragraf tentang kerja sama siswa kelas 6 yang beragam dalam pentas seni, peserta didik dapat menentukan simpulan isi teks yang paling tepat.',
+      'Disajikan teks singkat tentang kerja sama siswa kelas 6, peserta didik dapat menentukan simpulan isi teks.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   6: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menarik simpulan hubungan sebab-akibat dan solusi dari teks bertema pelestarian lingkungan.',
+      'Peserta didik dapat menentukan simpulan sederhana dari kalimat bertema pengurangan sampah plastik.',
     indikatorSoal:
-      'Disajikan paragraf mengenai dampak sampah plastik dan upaya pencegahannya, peserta didik dapat menyimpulkan solusi yang tepat sesuai isi teks.',
-    levelKognitif: 'L3',
+      'Disajikan dua kalimat tentang penggunaan tas kain dan botol minum sendiri, peserta didik dapat menentukan simpulan yang sesuai.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   7: {
     elemen: 'Menyimak',
     tujuanPembelajaran:
-      'Peserta didik dapat memahami informasi pokok dari teks laporan hasil wawancara berdasarkan stimulus gambar dan dialog.',
+      'Peserta didik dapat mengenali topik dari kutipan wawancara singkat berdasarkan gambar.',
     indikatorSoal:
-      'Disajikan ilustrasi wawancara dan dialog antara siswa dengan petugas kebun sekolah, peserta didik dapat menentukan topik laporan wawancara yang tepat.',
-    levelKognitif: 'L2',
+      'Disajikan gambar dan dialog singkat dua baris antara siswa dan petugas kebun, peserta didik dapat menentukan topik wawancara.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   8: {
     elemen: 'Menulis',
     tujuanPembelajaran:
-      'Peserta didik dapat melengkapi bagian hasil pada teks laporan hasil pengamatan dengan kalimat faktual dan objektif.',
+      'Peserta didik dapat melengkapi bagian hasil pengamatan dengan kalimat fakta sederhana.',
     indikatorSoal:
-      'Disajikan kerangka laporan pengamatan taman hidroponik sekolah, peserta didik dapat memilih kalimat fakta yang tepat untuk melengkapi bagian hasil pengamatan.',
+      'Disajikan kerangka singkat laporan pengamatan taman sekolah, peserta didik dapat memilih kalimat fakta yang tepat.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   9: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menemukan informasi penting menggunakan kata tanya (ADIKSIMBA) dalam teks narasi sejarah.',
+      'Peserta didik dapat menemukan informasi tersurat (tokoh) dalam teks narasi sejarah singkat.',
     indikatorSoal:
-      'Disajikan ilustrasi dan penggalan teks narasi sejarah Proklamasi 17 Agustus 1945, peserta didik dapat menentukan informasi penting sesuai pertanyaan "Mengapa".',
-    levelKognitif: 'L2',
+      'Disajikan gambar dan satu kalimat narasi sejarah Proklamasi 1945, peserta didik dapat menyebutkan tokoh pembaca proklamasi.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   10: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menentukan ide pokok dalam teks narasi sejarah perjuangan bangsa.',
+      'Peserta didik dapat menentukan ide pokok dalam teks narasi sejarah singkat.',
     indikatorSoal:
-      'Disajikan teks narasi sejarah peristiwa Kongres Pemuda II, peserta didik dapat menentukan ide pokok paragraf dengan tepat.',
+      'Disajikan dua kalimat narasi sejarah Kongres Pemuda 1928, peserta didik dapat menentukan ide pokok bacaan.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   11: {
     elemen: 'Menulis',
     tujuanPembelajaran:
-      'Peserta didik dapat menyusun kalimat acak menjadi paragraf teks narasi yang runtut sesuai alur kronologis.',
+      'Peserta didik dapat menyusun kalimat acak menjadi paragraf narasi yang runtut.',
     indikatorSoal:
-      'Disajikan empat kalimat acak tentang kegiatan membersihkan pantai, peserta didik dapat mengurutkan kalimat tersebut menjadi paragraf narasi yang padu.',
+      'Disajikan tiga kalimat acak tentang membersihkan pantai, peserta didik dapat mengurutkan menjadi paragraf runtut.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   12: {
     elemen: 'Berbicara dan Mempresentasikan',
     tujuanPembelajaran:
-      'Peserta didik dapat menentukan teknik penyajian dan sikap yang efektif saat mempresentasikan teks narasi di depan kelas.',
+      'Peserta didik dapat mengenali sikap yang baik saat mempresentasikan teks narasi di kelas.',
     indikatorSoal:
-      'Disajikan ilustrasi situasi siswa yang akan mempresentasikan teks narasi, peserta didik dapat memilih teknik pelafalan, intonasi, dan sikap presentasi yang tepat.',
-    levelKognitif: 'L2',
+      'Disajikan pernyataan tentang kegiatan presentasi cerita, peserta didik dapat memilih sikap penyampaian yang tepat.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   13: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat mengidentifikasi jenis teks cerita rakyat berupa legenda berdasarkan ciri isinya.',
+      'Peserta didik dapat mengidentifikasi jenis cerita rakyat legenda.',
     indikatorSoal:
-      'Disajikan gambar dan penggalan kisah asal-usul Danau Toba, peserta didik dapat mengidentifikasi jenis teks tersebut sebagai legenda.',
+      'Disajikan gambar dan satu kalimat kisah asal-usul Danau Toba, peserta didik dapat mengidentifikasi jenis teks legenda.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   14: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat membedakan pernyataan yang termasuk mitos dan fakta dalam kehidupan sehari-hari.',
+      'Peserta didik dapat membedakan pernyataan fakta dengan mitos dalam kehidupan sehari-hari.',
     indikatorSoal:
-      'Disajikan empat pernyataan terkait fenomena alam dan kepercayaan masyarakat, peserta didik dapat mengelompokkan pasangan mitos dan fakta dengan benar.',
-    levelKognitif: 'L3',
+      'Disajikan empat kalimat pilihan, peserta didik dapat memilih kalimat yang termasuk fakta ilmiah.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
   15: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat mengidentifikasi penggunaan majas personifikasi dalam karya sastra anak/puisi.',
+      'Peserta didik dapat mengenali majas personifikasi dalam kalimat sederhana.',
     indikatorSoal:
-      'Disajikan kutipan puisi alam tiga larik, peserta didik dapat mengidentifikasi jenis majas personifikasi yang digunakan pada larik tersebut.',
-    levelKognitif: 'L2',
+      'Disajikan satu kalimat bermajas tentang daun kelapa di pantai, peserta didik dapat menentukan jenis majas personifikasi.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   16: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat membedakan majas hiperbola, metafora, dan simile dalam kalimat sastra.',
+      'Peserta didik dapat mengidentifikasi majas simile berdasarkan kata pembanding.',
     indikatorSoal:
-      'Disajikan tiga kalimat bernomor yang mengandung gaya bahasa berbeda, peserta didik dapat menentukan jenis majas hiperbola, metafora, dan simile secara berurutan.',
-    levelKognitif: 'L3',
+      'Disajikan satu kalimat dengan kata pembanding "bagaikan", peserta didik dapat menentukan jenis majas simile.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
   17: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat mengenali struktur teks eksplanasi ilmiah bertema inovasi teknologi energi bersih.',
+      'Peserta didik dapat mengenali pengertian dan ciri teks eksplanasi ilmiah.',
     indikatorSoal:
-      'Disajikan skema gambar panel surya dan teks cara kerjanya, peserta didik dapat menentukan bagian struktur deretan penjelas pada teks eksplanasi tersebut.',
+      'Disajikan gambar panel surya dan satu kalimat penjelasannya, peserta didik dapat mengidentifikasi jenis teks eksplanasi ilmiah.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   18: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat membedakan ciri teks catatan perjalanan dengan jenis teks lainnya.',
+      'Peserta didik dapat mengenali contoh kutipan teks catatan perjalanan.',
     indikatorSoal:
-      'Disajikan kutipan teks kunjungan edukasi ke Taman Nasional Bali Barat secara kronologis, peserta didik dapat mengidentifikasi teks tersebut sebagai catatan perjalanan.',
-    levelKognitif: 'L2',
+      'Disajikan dua kalimat pengalaman berkunjung ke Taman Nasional Bali Barat, peserta didik dapat mengidentifikasi catatan perjalanan.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   19: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menentukan ringkasan isi teks eksplanasi ilmiah dengan memadukan gagasan pokok antarparagraf.',
+      'Peserta didik dapat menentukan ringkasan singkat dari teks eksplanasi ilmiah.',
     indikatorSoal:
-      'Disajikan dua paragraf teks eksplanasi ilmiah tentang pemanasan global, peserta didik dapat memilih ringkasan isi teks yang paling tepat dan runtut.',
-    levelKognitif: 'L3',
+      'Disajikan teks dua kalimat tentang pemanasan global, peserta didik dapat memilih ringkasan yang sesuai.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
   20: {
     elemen: 'Menulis',
     tujuanPembelajaran:
-      'Peserta didik dapat menerapkan kaidah kebahasaan dalam menulis dan mempresentasikan teks eksplanasi ilmiah.',
+      'Peserta didik dapat memilih penggunaan bahasa baku dan media bantu saat menulis/mempresentasikan eksplanasi ilmiah.',
     indikatorSoal:
-      'Disajikan rencana penyusunan presentasi teks eksplanasi ilmiah, peserta didik dapat menentukan kaidah bahasa baku, konjungsi kausalitas, dan alat bantu visual yang tepat.',
+      'Disajikan topik presentasi proses hujan, peserta didik dapat memilih penggunaan bahasa baku dan bagan alur.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   21: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat mengevaluasi sinonim kata, ide pokok, dan simpulan isi teks bertema pelestarian kehidupan di bumi.',
+      'Peserta didik dapat menentukan sinonim dan isi bacaan singkat tentang pelestarian bumi.',
     indikatorSoal:
-      'Disajikan gambar dan teks pelestarian ekosistem serta 3 pilihan pernyataan, peserta didik dapat memilih semua pernyataan yang benar terkait sinonim dan simpulan teks.',
-    levelKognitif: 'L2',
+      'Disajikan gambar dan dua kalimat tentang menanam pohon serta 3 opsi, peserta didik memilih pernyataan yang benar.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   22: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis penggunaan berbagai majas (personifikasi, metafora, hiperbola) dalam penggalan teks narasi.',
+      'Peserta didik dapat mengidentifikasi majas personifikasi dan hiperbola pada kalimat singkat.',
     indikatorSoal:
-      'Disajikan penggalan teks narasi bermajas dan 3 pilihan pernyataan analisis gaya bahasa, peserta didik dapat memilih semua pernyataan yang tepat.',
-    levelKognitif: 'L3',
+      'Disajikan dua kalimat bermajas singkat dan 3 opsi pernyataan, peserta didik dapat memilih semua pernyataan yang benar.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
   23: {
     elemen: 'Menulis',
     tujuanPembelajaran:
-      'Peserta didik dapat mengevaluasi ciri kebahasaan, struktur, dan teknik meringkas teks eksplanasi ilmiah.',
+      'Peserta didik dapat mengenali ciri dan cara meringkas teks eksplanasi ilmiah.',
     indikatorSoal:
-      'Disajikan 3 pernyataan mengenai teks eksplanasi ilmiah dan penyusunan ringkasannya, peserta didik dapat memilih semua pernyataan yang benar.',
-    levelKognitif: 'L3',
+      'Disajikan 3 pernyataan tentang teks eksplanasi ilmiah, peserta didik dapat memilih semua pernyataan yang benar.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
   24: {
     elemen: 'Membaca dan Memirsa',
     tujuanPembelajaran:
-      'Peserta didik dapat membedakan informasi yang bersifat legenda, mitos, dan fakta ilmiah dalam bacaan Nusantara.',
+      'Peserta didik dapat membedakan legenda dan fakta ilmiah dari bacaan singkat.',
     indikatorSoal:
-      'Disajikan kutipan tentang kisah terjadinya Selat Bali dan penjelasan geologinya beserta 2 pernyataan, peserta didik dapat menentukan kebenaran (Benar/Salah) tiap pernyataan.',
-    levelKognitif: 'L2',
+      'Disajikan dua kalimat tentang Selat Bali dan 2 pernyataan, peserta didik dapat menentukan Benar atau Salah.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   25: {
     elemen: 'Berbicara dan Mempresentasikan',
     tujuanPembelajaran:
-      'Peserta didik dapat mengevaluasi keabsahan informasi pada teks laporan wawancara dan unsur penting teks narasi sejarah.',
+      'Peserta didik dapat mengenali peran narasumber wawancara dan informasi tanggal pada narasi sejarah.',
     indikatorSoal:
-      'Disajikan kutipan laporan wawancara pengrajin bambu dan narasi sejarah Hari Pahlawan beserta 2 pernyataan, peserta didik dapat menentukan nilai Benar/Salah tiap pernyataan.',
-    levelKognitif: 'L3',
+      'Disajikan dua kalimat singkat wawancara dan narasi sejarah beserta 2 pernyataan, peserta didik menentukan Benar atau Salah.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
 };
@@ -323,7 +323,7 @@ export function getQuestionBlueprint(q: Question, index: number): QuestionBluepr
     q.indikatorSoal ||
     (def
       ? def.indikatorSoal
-      : `Disajikan stimulus bacaan tentang ${q.topic}, peserta didik dapat menentukan jawaban yang tepat.`);
+      : `Disajikan stimulus bacaan singkat tentang ${q.topic}, peserta didik dapat menentukan jawaban yang tepat.`);
 
   const bobotSkor = q.bobot || (def ? def.bobotSkor : 1);
 
