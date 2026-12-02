@@ -1,0 +1,8 @@
+{
+  "name": "Sumatif 4 Bahasa Indonesia Kelas 6 2026-2027",
+  "description": "Lestarikan kehidupan di bumi, Berbeda tetapi tetap satu, Berbagai inovasi pada era globalisasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
